@@ -1,0 +1,9 @@
+diff --git a/README.md b/README.md
+index b2bbe2e..a84d5b8 100644
+--- a/README.md
++++ b/README.md
+@@ -7,3 +7,4 @@
+ 5. Конфликты и их разрешение.
+ Первое изменение содержание файла
+ Добавлене diff
++Тестовая строка для diff.
