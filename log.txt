@@ -1,0 +1,27 @@
+commit 92980bed67baec2e476269edbae32b57e7ad5b70
+Author: Maxim Kharchenko <maxim28032020@gmail.com>
+Date:   Fri Oct 17 00:28:45 2025 +0600
+
+    Создание содержания diff
+
+commit 737f6c1aa3e233d605e3eed90f9ee4c983ef9354
+Author: Maxim Kharchenko <maxim28032020@gmail.com>
+Date:   Fri Oct 17 00:14:27 2025 +0600
+
+    Изменение README: добаление diff
+
+commit 5d21966cf18b2ad79da68bedaf03f164ed5473ae
+Author: Maxim Kharchenko <maxim28032020@gmail.com>
+Date:   Fri Oct 17 00:01:15 2025 +0600
+
+    Изменение README
+
+commit 3a63ed4dee6b5cff9da54b9370e31f41369a126e
+Author: Maxim Kharchenko <maxim28032020@gmail.com>
+Date:   Thu Oct 16 23:41:13 2025 +0600
+
+    Добавлен README
+* 92980be (HEAD -> main) Создание содержания diff
+* 737f6c1 Изменение README: добаление diff
+* 5d21966 Изменение README
+* 3a63ed4 (origin/main) Добавлен README
